@@ -1,0 +1,1430 @@
+[
+  {
+    "subdir": "WFDBRecords/02/024",
+    "name": "JS01508",
+    "class": "PVC",
+    "dx": "427084000,164909002,55827005,429622005,59931005,17338001"
+  },
+  {
+    "subdir": "WFDBRecords/02/024",
+    "name": "JS01483",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/02/024",
+    "name": "JS01497",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/02/024",
+    "name": "JS01468",
+    "class": "N",
+    "dx": "427084000"
+  },
+  {
+    "subdir": "WFDBRecords/02/024",
+    "name": "JS01469",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/02/024",
+    "name": "JS01496",
+    "class": "N",
+    "dx": "426177001,39732003"
+  },
+  {
+    "subdir": "WFDBRecords/02/024",
+    "name": "JS01482",
+    "class": "PVC",
+    "dx": "426783006,164909002,17338001"
+  },
+  {
+    "subdir": "WFDBRecords/02/024",
+    "name": "JS01509",
+    "class": "AF",
+    "dx": "164889003"
+  },
+  {
+    "subdir": "WFDBRecords/02/024",
+    "name": "JS01494",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/02/024",
+    "name": "JS01480",
+    "class": "N",
+    "dx": "426783006,55827005"
+  },
+  {
+    "subdir": "WFDBRecords/02/024",
+    "name": "JS01481",
+    "class": "AF",
+    "dx": "164889003"
+  },
+  {
+    "subdir": "WFDBRecords/02/024",
+    "name": "JS01495",
+    "class": "N",
+    "dx": "426783006"
+  },
+  {
+    "subdir": "WFDBRecords/02/024",
+    "name": "JS01491",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/02/024",
+    "name": "JS01485",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/02/024",
+    "name": "JS01484",
+    "class": "AF",
+    "dx": "164889003"
+  },
+  {
+    "subdir": "WFDBRecords/02/024",
+    "name": "JS01490",
+    "class": "ST",
+    "dx": "426177001,164934002"
+  },
+  {
+    "subdir": "WFDBRecords/02/024",
+    "name": "JS01486",
+    "class": "N",
+    "dx": "427084000"
+  },
+  {
+    "subdir": "WFDBRecords/02/024",
+    "name": "JS01492",
+    "class": "N",
+    "dx": "426783006"
+  },
+  {
+    "subdir": "WFDBRecords/02/024",
+    "name": "JS01479",
+    "class": "N",
+    "dx": "426783006"
+  },
+  {
+    "subdir": "WFDBRecords/02/024",
+    "name": "JS01478",
+    "class": "AF",
+    "dx": "164889003,428750005"
+  },
+  {
+    "subdir": "WFDBRecords/02/024",
+    "name": "JS01493",
+    "class": "N",
+    "dx": "426783006"
+  },
+  {
+    "subdir": "WFDBRecords/02/024",
+    "name": "JS01487",
+    "class": "MI",
+    "dx": "427084000,164917005,251198002,164909002,164865005,59118001,164931005"
+  },
+  {
+    "subdir": "WFDBRecords/02/024",
+    "name": "JS01501",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/02/024",
+    "name": "JS01475",
+    "class": "PAC",
+    "dx": "427084000,39732003,284470004,251198002,164909002"
+  },
+  {
+    "subdir": "WFDBRecords/02/024",
+    "name": "JS01474",
+    "class": "RBBB",
+    "dx": "426177001,59118001"
+  },
+  {
+    "subdir": "WFDBRecords/02/024",
+    "name": "JS01500",
+    "class": "LBBB",
+    "dx": "426177001,164909002"
+  },
+  {
+    "subdir": "WFDBRecords/02/024",
+    "name": "JS01502",
+    "class": "N",
+    "dx": "426177001,47665007"
+  },
+  {
+    "subdir": "WFDBRecords/02/024",
+    "name": "JS01476",
+    "class": "AF",
+    "dx": "164890007,47665007,233917008,251198002,59118001"
+  },
+  {
+    "subdir": "WFDBRecords/02/024",
+    "name": "JS01463",
+    "class": "N",
+    "dx": "426177001,55827005"
+  },
+  {
+    "subdir": "WFDBRecords/02/024",
+    "name": "JS01477",
+    "class": "N",
+    "dx": "427084000"
+  },
+  {
+    "subdir": "WFDBRecords/02/024",
+    "name": "JS01503",
+    "class": "ST",
+    "dx": "426177001,428750005"
+  },
+  {
+    "subdir": "WFDBRecords/02/024",
+    "name": "JS01507",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/02/024",
+    "name": "JS01498",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/02/024",
+    "name": "JS01473",
+    "class": "N",
+    "dx": "426177001,59931005"
+  },
+  {
+    "subdir": "WFDBRecords/02/024",
+    "name": "JS01467",
+    "class": "N",
+    "dx": "426783006"
+  },
+  {
+    "subdir": "WFDBRecords/02/024",
+    "name": "JS01472",
+    "class": "N",
+    "dx": "426783006,251146004"
+  },
+  {
+    "subdir": "WFDBRecords/02/024",
+    "name": "JS01499",
+    "class": "AF",
+    "dx": "164889003,164934002"
+  },
+  {
+    "subdir": "WFDBRecords/02/024",
+    "name": "JS01512",
+    "class": "AF",
+    "dx": "164890007,428750005"
+  },
+  {
+    "subdir": "WFDBRecords/02/024",
+    "name": "JS01506",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/02/024",
+    "name": "JS01510",
+    "class": "ST",
+    "dx": "427084000,428750005"
+  },
+  {
+    "subdir": "WFDBRecords/02/024",
+    "name": "JS01504",
+    "class": "ST",
+    "dx": "426177001,164934002"
+  },
+  {
+    "subdir": "WFDBRecords/02/024",
+    "name": "JS01470",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/02/024",
+    "name": "JS01471",
+    "class": "AF",
+    "dx": "164889003,698252002,164934002"
+  },
+  {
+    "subdir": "WFDBRecords/02/024",
+    "name": "JS01465",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/02/024",
+    "name": "JS01505",
+    "class": "N",
+    "dx": "426783006"
+  },
+  {
+    "subdir": "WFDBRecords/02/024",
+    "name": "JS01511",
+    "class": "N",
+    "dx": "426177001,55827005"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01796",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01782",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01812",
+    "class": "ST",
+    "dx": "426783006,164934002"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01813",
+    "class": "ST",
+    "dx": "427084000,164934002"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01807",
+    "class": "AF",
+    "dx": "164889003"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01783",
+    "class": "N",
+    "dx": "426783006"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01797",
+    "class": "N",
+    "dx": "427084000,55827005"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01781",
+    "class": "N",
+    "dx": "427084000"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01795",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01811",
+    "class": "AF",
+    "dx": "164890007,39732003,59118001,164934002"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01805",
+    "class": "N",
+    "dx": "426783006,55827005"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01839",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01838",
+    "class": "N",
+    "dx": "426783006"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01804",
+    "class": "N",
+    "dx": "427084000"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01810",
+    "class": "ST",
+    "dx": "426177001,111975006,164934002"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01794",
+    "class": "N",
+    "dx": "427084000"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01780",
+    "class": "N",
+    "dx": "426177001,55827005"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01784",
+    "class": "PAC",
+    "dx": "426177001,39732003,284470004,164934002"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01790",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01828",
+    "class": "ST",
+    "dx": "426177001,164934002"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01814",
+    "class": "N",
+    "dx": "426783006"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01800",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01801",
+    "class": "ST",
+    "dx": "426177001,164934002"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01815",
+    "class": "AF",
+    "dx": "164890007,47665007,111975006"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01829",
+    "class": "N",
+    "dx": "426177001,55827005"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01791",
+    "class": "N",
+    "dx": "427084000,47665007,251198002"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01785",
+    "class": "LBBB",
+    "dx": "427084000,164917005,164909002,164931005"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01793",
+    "class": "AF",
+    "dx": "164889003"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01787",
+    "class": "ST",
+    "dx": "426177001,164934002"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01778",
+    "class": "N",
+    "dx": "426783006"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01803",
+    "class": "N",
+    "dx": "426783006"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01817",
+    "class": "ST",
+    "dx": "426177001,270492004,428750005"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01816",
+    "class": "AF",
+    "dx": "164889003,164934002"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01802",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01779",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01786",
+    "class": "N",
+    "dx": "426783006"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01792",
+    "class": "LBBB",
+    "dx": "426177001,164909002"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01865",
+    "class": "AF",
+    "dx": "164890007,233917008,698252002,428750005"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01871",
+    "class": "ST",
+    "dx": "427084000,55827005,429622005,428750005,164934002"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01859",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01858",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01870",
+    "class": "PVC",
+    "dx": "164889003,428750005,17338001"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01864",
+    "class": "N",
+    "dx": "427084000"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01872",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01866",
+    "class": "RBBB",
+    "dx": "426177001,39732003,59118001,164934002,164937009"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01867",
+    "class": "N",
+    "dx": "426177001,55827005"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01873",
+    "class": "ST",
+    "dx": "426177001,164934002"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01862",
+    "class": "PVC",
+    "dx": "426177001,17338001"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01848",
+    "class": "N",
+    "dx": "427084000"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01860",
+    "class": "N",
+    "dx": "426177001,39732003"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01874",
+    "class": "N",
+    "dx": "426177001,55827005"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01861",
+    "class": "N",
+    "dx": "426783006"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01849",
+    "class": "N",
+    "dx": "427084000"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01844",
+    "class": "AF",
+    "dx": "164890007,233917008"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01851",
+    "class": "AF",
+    "dx": "164889003"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01845",
+    "class": "N",
+    "dx": "426783006"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01853",
+    "class": "PAC",
+    "dx": "427084000,39732003,284470004,251198002"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01847",
+    "class": "ST",
+    "dx": "426177001,270492004,164934002"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01846",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01852",
+    "class": "N",
+    "dx": "426783006"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01856",
+    "class": "PAC",
+    "dx": "426177001,284470004,47665007,426995002,251146004,111975006,428750005"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01842",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01843",
+    "class": "N",
+    "dx": "427084000"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01857",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01869",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01841",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01855",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01854",
+    "class": "AF",
+    "dx": "164889003,429622005,428750005,59931005"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01840",
+    "class": "AF",
+    "dx": "164889003,47665007"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01868",
+    "class": "AF",
+    "dx": "164889003,55827005,59118001"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01774",
+    "class": "ST",
+    "dx": "426177001,164934002"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01827",
+    "class": "N",
+    "dx": "426177001,270492004,55827005,164931005"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01833",
+    "class": "N",
+    "dx": "426177001,39732003"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01832",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01826",
+    "class": "N",
+    "dx": "426177001,39732003"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01775",
+    "class": "N",
+    "dx": "427084000"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01788",
+    "class": "N",
+    "dx": "427084000"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01777",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01830",
+    "class": "N",
+    "dx": "426177001,55827005"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01818",
+    "class": "AF",
+    "dx": "164889003,698252002,55827005,428750005"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01819",
+    "class": "AF",
+    "dx": "164889003,55827005"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01825",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01831",
+    "class": "N",
+    "dx": "427084000,164917005"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01776",
+    "class": "N",
+    "dx": "427084000,47665007"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01789",
+    "class": "PVC",
+    "dx": "164889003,55827005,17338001"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01799",
+    "class": "RBBB",
+    "dx": "426177001,39732003,164917005,59118001,164934002"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01809",
+    "class": "N",
+    "dx": "426783006"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01835",
+    "class": "N",
+    "dx": "426783006"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01821",
+    "class": "ST",
+    "dx": "426783006,164931005,164934002,59931005"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01820",
+    "class": "N",
+    "dx": "426177001,55827005"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01834",
+    "class": "N",
+    "dx": "426783006"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01808",
+    "class": "N",
+    "dx": "427084000"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01822",
+    "class": "AF",
+    "dx": "164889003,59118001,164934002"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01836",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01837",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/02/027",
+    "name": "JS01823",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00305",
+    "class": "N",
+    "dx": "427084000"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00265",
+    "class": "ST",
+    "dx": "426783006,428750005"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00271",
+    "class": "N",
+    "dx": "426177001,428417006,55827005"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00258",
+    "class": "ST",
+    "dx": "426783006,164912004,429622005,428750005,164934002"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00270",
+    "class": "AF",
+    "dx": "164889003,164934002"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00264",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00304",
+    "class": "N",
+    "dx": "426177001,39732003"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00306",
+    "class": "AF",
+    "dx": "164889003,164909002"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00299",
+    "class": "N",
+    "dx": "426783006,55827005"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00272",
+    "class": "AF",
+    "dx": "164889003,55827005,164934002"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00266",
+    "class": "AF",
+    "dx": "164889003,164917005"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00267",
+    "class": "N",
+    "dx": "426177001,55827005"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00273",
+    "class": "N",
+    "dx": "426177001,55827005"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00298",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00307",
+    "class": "N",
+    "dx": "426783006"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00303",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00288",
+    "class": "AF",
+    "dx": "164890007"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00277",
+    "class": "N",
+    "dx": "426783006"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00263",
+    "class": "N",
+    "dx": "426177001,251146004"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00262",
+    "class": "PAC",
+    "dx": "427084000,284470004"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00276",
+    "class": "AF",
+    "dx": "164889003,698252002,428750005"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00289",
+    "class": "AF",
+    "dx": "164889003,428750005"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00302",
+    "class": "N",
+    "dx": "426177001,55827005"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00300",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00248",
+    "class": "N",
+    "dx": "251146004,426177001"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00260",
+    "class": "AF",
+    "dx": "164889003,251199005,164934002"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00274",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00261",
+    "class": "ST",
+    "dx": "426177001,55827005,164934002"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00249",
+    "class": "AF",
+    "dx": "164889003,164934002"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00301",
+    "class": "N",
+    "dx": "426177001,39732003,251146004"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00212",
+    "class": "N",
+    "dx": "426177001,39732003"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00213",
+    "class": "N",
+    "dx": "427084000"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00211",
+    "class": "PVC",
+    "dx": "426177001,164934002,17338001"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00239",
+    "class": "N",
+    "dx": "427084000,251180001"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00238",
+    "class": "AF",
+    "dx": "164889003"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00210",
+    "class": "AF",
+    "dx": "164889003,164934002"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00228",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00215",
+    "class": "AF",
+    "dx": "164889003,55827005,164934002"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00229",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00217",
+    "class": "N",
+    "dx": "427084000,47665007"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00216",
+    "class": "RBBB",
+    "dx": "426177001,59118001"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00227",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00232",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00226",
+    "class": "AF",
+    "dx": "164890007,233917008,164934002"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00230",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00224",
+    "class": "N",
+    "dx": "426783006"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00218",
+    "class": "ST",
+    "dx": "426783006,270492004,39732003,164934002"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00219",
+    "class": "AF",
+    "dx": "164889003,164917005,429622005,428750005,164934002"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00225",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00231",
+    "class": "AF",
+    "dx": "164890007,164934002"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00209",
+    "class": "AF",
+    "dx": "164889003,164934002,164937009"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00235",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00221",
+    "class": "N",
+    "dx": "426177001,270492004"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00220",
+    "class": "N",
+    "dx": "426783006"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00234",
+    "class": "AF",
+    "dx": "164889003,55827005,164934002"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00208",
+    "class": "AF",
+    "dx": "164889003,111975006,59118001,164937009"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00222",
+    "class": "N",
+    "dx": "427084000"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00236",
+    "class": "N",
+    "dx": "426783006"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00237",
+    "class": "N",
+    "dx": "427084000"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00223",
+    "class": "N",
+    "dx": "426783006"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00287",
+    "class": "ST",
+    "dx": "426177001,164934002"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00293",
+    "class": "N",
+    "dx": "426783006"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00244",
+    "class": "AF",
+    "dx": "164889003,164934002"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00250",
+    "class": "AF",
+    "dx": "164889003,55827005"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00278",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00279",
+    "class": "N",
+    "dx": "427084000,251199005"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00251",
+    "class": "AF",
+    "dx": "164890007,47665007"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00245",
+    "class": "RBBB",
+    "dx": "426783006,59118001"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00292",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00286",
+    "class": "N",
+    "dx": "426783006"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00290",
+    "class": "AF",
+    "dx": "164890007"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00284",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00253",
+    "class": "ST",
+    "dx": "426177001,55827005,164934002,59931005"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00247",
+    "class": "N",
+    "dx": "427084000"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00252",
+    "class": "N",
+    "dx": "426783006,251199005"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00291",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00295",
+    "class": "N",
+    "dx": "426177001,164947007"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00281",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00256",
+    "class": "AF",
+    "dx": "164889003,59118001"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00242",
+    "class": "N",
+    "dx": "426177001,55827005"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00243",
+    "class": "AF",
+    "dx": "164889003"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00257",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00280",
+    "class": "N",
+    "dx": "426783006"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00294",
+    "class": "N",
+    "dx": "427084000,47665007"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00309",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00282",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00296",
+    "class": "AF",
+    "dx": "164889003,55827005,428750005"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00269",
+    "class": "AF",
+    "dx": "164889003,164934002"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00241",
+    "class": "N",
+    "dx": "426177001,55827005"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00255",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00254",
+    "class": "ST",
+    "dx": "427084000,164934002"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00240",
+    "class": "N",
+    "dx": "426177001"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00268",
+    "class": "N",
+    "dx": "426177001,270492004"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00297",
+    "class": "N",
+    "dx": "426177001,164931005"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00283",
+    "class": "N",
+    "dx": "426783006"
+  },
+  {
+    "subdir": "WFDBRecords/01/012",
+    "name": "JS00308",
+    "class": "N",
+    "dx": "426177001"
+  }
+]
